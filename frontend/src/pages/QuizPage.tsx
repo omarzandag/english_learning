@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { useAuth } from "../auth";
 import { formatWhen } from "../format";
 import type { AttemptHistory, AttemptResult, CheckResult, GrammarQuestion } from "../types";
-import { Alert, EmptyState, Field, fieldClass, LevelSelect, PageHeader, PrimaryButton, SecondaryButton, Spinner } from "../ui";
+import { Alert, EmptyState, Field, fieldClass, LevelSelect, PageHeader, PrimaryButton, SecondaryButton} from "../ui";
 
 interface CheckedAnswer extends CheckResult {
   selected: number;
